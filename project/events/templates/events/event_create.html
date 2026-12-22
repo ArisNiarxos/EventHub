@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width,
+initial-scale=1">
+    <title>EventHub</title>
+    <link href="https://cdn.jsdelivr.net/
+npm/bootstrap@5.3.3/dist/css/
+bootstrap.min.css"
+          rel="stylesheet">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/
+events/">EventHub</a>
+    </div>
+</nav>
+<div class="container py-5">
+    <h1 class="mb-4">Δημιουργία νέας εκδήλωσης</h1>
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Τίτλος εκδήλωσης</label>
+                    <input type="text"
+                           name="title"
+                           class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Περιγραφή</label>
+                    <textarea name="description"
+                              class="form-control"
+                              rows="4">
+                    </textarea>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Κατηγορία</label>
+                    <select name="category" class="form-select">
+                        <option>Συναυλίες</option>
+                        <option>Σεμινάρια</option>
+                        <option>Συνέδρια</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Ημερομηνία και ώρα</label>
+                    <input type="datetime-local"
+                           name="date"
+                           class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Τοποθεσία</label>
+                    <input type="text"
+                           name="location"
+                           class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Μέγιστος αριθμός θέσεων</label>
+                    <input type="number"
+                           name="capacity"
+                           min="1"
+                           class="form-control">
+                </div>
+                <button type="button"
+                        class="btn btn-success">
+                        Δημιουργία εκδήλωσης
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+<footer class="bg-dark text-white text-center p-3">EventHub - Διοργάνωση Εκδηλώσεων </footer>
+</body>
+</html>
+                
+                           
+
+                

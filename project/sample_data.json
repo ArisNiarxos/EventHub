@@ -1,0 +1,118 @@
+[
+{
+    "model": "events.category",
+    "pk": 2,
+    "fields": {
+        "name": "Συναυλίες"
+    }
+},
+{
+    "model": "events.category",
+    "pk": 3,
+    "fields": {
+        "name": "Σεμινάρια"
+    }
+},
+{
+    "model": "events.category",
+    "pk": 4,
+    "fields": {
+        "name": "Συνέδρια"
+    }
+},
+{
+    "model": "events.category",
+    "pk": 5,
+    "fields": {
+        "name": "Κινηματογράφος"
+    }
+},
+{
+    "model": "events.event",
+    "pk": 1,
+    "fields": {
+        "title": "Rock Music Festival",
+        "description": "Η εκδήλωση \"Rock Music Festival\" θα διεξαχθεί στις 20 Δεκεμβρίου και η πραγματοποιήση  εγγραφών για κλείσιμο θέσεων είναι εφικτή.",
+        "date": "2026-12-20T18:00:00Z",
+        "location": "Αθήνα",
+        "capacity": 100,
+        "category": 2
+    }
+},
+{
+    "model": "events.event",
+    "pk": 2,
+    "fields": {
+        "title": "Digital Marketing Workshop",
+        "description": "Το σεμινάριο Digital Marketing Workshop θα διεξαχθεί στις 27 Ιανουαρίου του νέου έτους με ώρα προσέλευσης στις 14:00 και οι εγγραφές για κλείσιμο θέσεων είναι εφικτές.",
+        "date": "2027-01-27T14:00:00Z",
+        "location": "Αθήνα",
+        "capacity": 30,
+        "category": 3
+    }
+},
+{
+    "model": "events.event",
+    "pk": 3,
+    "fields": {
+        "title": "Business Conference",
+        "description": "Το επιχειρηματικό συνέδριο Business Conference για το έτος 2027 θα διεξαχθεί για πρώτη φορά στην Θεσσαλονική στις 17 Μαρτίου και είναι εφικτή η πραγματοποίηση εγγραφών για κλείσιμο θέσεων.",
+        "date": "2027-03-17T16:15:00Z",
+        "location": "Θεσσαλονίκη",
+        "capacity": 80,
+        "category": 4
+    }
+},
+{
+    "model": "events.event",
+    "pk": 4,
+    "fields": {
+        "title": "Κωμωδία",
+        "description": "Η προπώληση εισητηρίων για την νέα κωμωδία έχει ξεκινήσει και εγγυάται πολύ γέλιο!!!",
+        "date": "2027-03-29T20:00:00Z",
+        "location": "Αθήνα",
+        "capacity": 50,
+        "category": 5
+    }
+},
+{
+    "model": "events.event",
+    "pk": 5,
+    "fields": {
+        "title": "Innovation 2027",
+        "description": "Το νέο συνέδριο με όνομα Innovation 2027 το οποίο θα λάβει μέρος στην Κέρκυρα, θα αφορά την παρουσίαση νέων προτωποριακών προιόντων.",
+        "date": "2027-05-07T13:00:00Z",
+        "location": "Κέρκυρα",
+        "capacity": 1,
+        "category": 4
+    }
+},
+{
+    "model": "events.participant",
+    "pk": 1,
+    "fields": {
+        "first_name": "Μάριος",
+        "last_name": "Κανδαράκης",
+        "email": "mariosk@example.com"
+    }
+},
+{
+    "model": "events.participant",
+    "pk": 2,
+    "fields": {
+        "first_name": "Κωνσταντίνος",
+        "last_name": "Καρκαντζός",
+        "email": "KKarkantzos@example.com"
+    }
+},
+{
+    "model": "events.registration",
+    "pk": 1,
+    "fields": {
+        "event": 4,
+        "participant": 1,
+        "registered_at": "2026-12-16T16:37:48.769Z",
+        "attended": false
+    }
+}
+]
